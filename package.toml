@@ -1,0 +1,12 @@
+schema = 1
+id = "com.hihusky.Review"
+runtime_id = "review"
+kind = "workflow"
+version = "0.3.0"
+target = "linux-x86_64"
+digest = "a0157a8e029d3af9afe50932b6e2deea27d65e11b27401a1b6b98f05b57e5751"
+
+[files]
+"plugin.toml" = "b63a1620b467c720fb835652603be4aa6ec23b2ce932993e58dcc575683e4e88"
+"app.wasm" = "68e6c284b0c9562cd65a7100c5223d28e3a928775ace9a38522abbf1e3c944e6"
+"example.toml" = "a2d80966921be3e01db55834847da5b9ecea47a53534ed7356949baf4d4da480"

@@ -1,0 +1,5 @@
+schema = 1
+id = "com.hihusky.Review"
+name = "Review"
+summary = "Run independent correctness and test coverage reviews of a proposed change."
+developer = "com.hihusky"
